@@ -1,0 +1,16 @@
+
+#label1{
+    font-size: 10em;
+    display: block;
+    text-align: center;
+}
+button{
+    font-family: verdana;
+    padding: 7px 8px;
+    border-radius: 3px;
+}
+
+div{
+    display: block;
+    text-align: center;
+}
